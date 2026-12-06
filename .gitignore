@@ -1,0 +1,22 @@
+cat << 'EOF' > .gitignore
+# Temporary and lock files
+*.lck
+~*.lck
+*.bak
+*.bck
+*_autosave-*
+*-save.pro
+*-save.kicad_pcb
+*-save.kicad_sch
+
+# KiCad automatic backup folders
+*-backups/
+
+# Build, Gerber, and netlist outputs
+*.net
+*.gbr
+*.drl
+*.pos
+*.rpt
+fp-info-cache
+EOF
