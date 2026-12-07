@@ -20,3 +20,6 @@ cat << 'EOF' > .gitignore
 *.rpt
 fp-info-cache
 EOF
+
+#.history folders 
+.history

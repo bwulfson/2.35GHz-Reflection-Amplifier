@@ -1155,7 +1155,7 @@
 				)
 			)
 		)
-		(property "Footprint" "usrFootprintLib:5.8GHz_Circulator_Molex"
+		(property "Footprint" "bwulfsonFootprints:2.35GHz_Circulator_Molex"
 			(at 124.46 88.9 0)
 			(hide yes)
 			(show_name no)

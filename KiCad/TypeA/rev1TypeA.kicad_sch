@@ -2984,7 +2984,7 @@
 				)
 			)
 		)
-		(property "Footprint" "bwulfsonFootprints:5.8GHz_Circulator_Molex"
+		(property "Footprint" "bwulfsonFootprints:2.35GHz_Circulator_Molex"
 			(at 124.46 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -3629,6 +3629,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 137.16 87.63 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c10271a3-eaa2-4797-ae74-b8eed659fd8d")
+		(property "Reference" "#PWR013"
+			(at 137.16 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 137.16 92.71 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 137.16 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 137.16 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 137.16 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "abb61044-fa85-4cda-a531-2172a95548db")
+		)
+		(instances
+			(project "rev1TypeA"
+				(path "/d07063bb-032b-4108-a1fe-185afdf9572c"
+					(reference "#PWR013")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Connector_Generic:Conn_01x02")
 		(at 199.39 52.07 0)
 		(unit 1)
@@ -3742,7 +3820,7 @@
 				)
 			)
 		)
-		(property "Footprint" "bwulfsonFootprints:5.8GHz_Circulator_Molex"
+		(property "Footprint" "bwulfsonFootprints:2.35GHz_Circulator_Molex"
 			(at 64.77 97.79 0)
 			(hide yes)
 			(show_name no)
